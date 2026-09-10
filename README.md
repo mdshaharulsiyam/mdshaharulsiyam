@@ -31,7 +31,7 @@
 
 ## 🚀 About Me
 
-I am Shaharul Siyam, a dedicated **Full Stack Developer** based in Mohakhali, Dhaka. I specialize in developing end-to-end web and mobile applications that are scalable, efficient, and user-friendly. With expertise spanning Node.js backend architectures, React/Next.js frontends, React Native mobile apps, and AWS deployment, I build robust systems focused on performance and seamless UX.
+Software Engineer with 2 years of experience in web and mobile development. Experienced in frontend and backend development with React.js, Next.js, Node.js, Express.js, and MongoDB, along with hands on experience in React Native. Enjoy building reliable, user friendly applications and working with modern development tools.
 
 - 💼 **Current Role:** Full Stack Developer at **SparkTech Agency** *(May 2024 – Present)*
 - 🎓 **Education:** B.Sc. in CSE at Uttara University | | Diploma in Computer Engineering from Pabna Polytechnic Institute *(GPA 3.59/4)*
