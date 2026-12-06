@@ -1,14 +1,14 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="binary-face-banner.png" alt="Md Shaharul Siyam - Binary Matrix Banner" width="100%" />
+  <img src="banner.png" alt="Md Shaharul Siyam — Software Engineer, Idea to Market" width="100%" />
 
   <br/><br/>
 
   <!-- Dynamic Typing Header -->
   <h1>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vcenter=true&width=600&lines=Hi+%F0%9F%90%8B%2C+I'm+Md+Shaharul+Siyam;Full+Stack+MERN+Developer;Building+Scalable+%26+Modern+Web+Apps;React+Native+%26+Cloud+Enthusiast" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF5722&center=true&vcenter=true&width=600&lines=Hi+%F0%9F%90%8B%2C+I'm+Md+Shaharul+Siyam;Full+Stack+MERN+Developer;Building+Scalable+%26+Modern+Web+Apps;React+Native+%26+Cloud+Enthusiast" alt="Typing SVG" />
     </a>
   </h1>
 
